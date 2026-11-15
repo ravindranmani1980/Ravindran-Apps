@@ -351,3 +351,12 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-off
 /* RM logo mark in the header (added 27 Oct 2026) */
 .brand{ white-space:nowrap; }
 .brand-mark{ display:inline-block; vertical-align:middle; height:32px; width:auto; margin:-4px 10px 0 0; }
+
+/* 15 Nov 2026: a lone last card in a two-column project grid fills the row, so no empty cell is left */
+.cards.projects.apps:not(.three) > .card:last-child:nth-child(odd){ grid-column:1 / -1; }
+
+/* 15 Nov 2026: switcher between Apps, Case studies and Code & guides */
+.subnav{ display:flex; flex-wrap:wrap; gap:8px; margin:22px 0 28px; }
+.subnav a{ display:inline-block; padding:7px 14px; border:1px solid #C3C9BE; border-radius:999px; background:var(--paper); color:var(--navy); font-size:0.9rem; font-weight:500; text-decoration:none; }
+.subnav a:hover, .subnav a:focus-visible{ border-color:var(--accent); }
+.subnav a[aria-current="page"]{ background:var(--navy); border-color:var(--navy); color:var(--paper); }
