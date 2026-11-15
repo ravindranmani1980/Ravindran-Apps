@@ -1,0 +1,12 @@
+Maniq logo v1
+Generated using the built-in image generation tool.
+Transparent PNG intended for light backgrounds.
+Palette: navy #0E2238, teal #5E9C97, gold #D79A45.
+Website integration has not been changed.
+
+Generation prompt:
+Use case: logo-brand
+Asset type: production logo for Maniq, a family of browser-based cloud security, FinOps, DevOps and productivity tools.
+Create one refined horizontal logo lockup, a distinctive compact geometric M emblem on the left and the exact word "Maniq" on the right. Capital M, lowercase a n i q. Custom clean humanist sans-serif typography, medium-bold weight, beautifully spaced, very legible. Emblem: a bold folded geometric M with a small precise gold facet suggesting insight, balanced, recognizable at favicon size. Keep it simple and original, with few shapes and strong silhouette.
+Palette taken from the actual site: deep navy #0E2238 for wordmark and main emblem, muted teal #5E9C97 as secondary emblem color, warm gold #D79A45 as one small accent.
+Flat vector-like graphic, crisp solid shapes, no gradients, no shadows, no 3D, no mockups, no cloud or shield clipart, no tagline, no extra text, no presentation board. One logo only, generous but not excessive clear space, transparent background. Wide landscape composition.
