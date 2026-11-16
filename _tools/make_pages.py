@@ -55,17 +55,17 @@ VIDEO = {
     'Maniq-Shield':         'https://youtu.be/KnoAlHQ2FhI',
     'Maniq-Watch':          'https://youtu.be/zGVGi_Ao6Rg',
     'Maniq-Govern':         'https://youtu.be/_78OEWnokhg',
-    'Maniq-Chronos':        '',
+    'Maniq-Chronos':        'https://youtu.be/veISFHpfO3c',
     'maniq-compare':        'https://youtu.be/NQtleY5oZBk',
     'maniq-invoice':        'https://youtu.be/nlu8zbqNqxI',
     'maniq-spend':          'https://youtu.be/waFrjN4kC0o',
     'maniq-sweep':          'https://youtu.be/wQ6AHZesPh0',
     'maniq-academy':        'https://youtu.be/n8pxh4odVqQ',
     'maniq-arcade':         'https://youtu.be/sKUw_Sd7eJI',
-    'Maniq-Vigil':          '',
-    'Maniq-Pipeline':       '',
-    'Maniq-PipeCraft':      '',
-    'Maniq-Trace':          '',
+    'Maniq-Vigil':          'https://youtu.be/XvVB6TlDjH4',
+    'Maniq-Pipeline':       'https://youtu.be/ostKiSD8fBE',
+    'Maniq-PipeCraft':      'https://youtu.be/gneyJH8XXcM',
+    'Maniq-Trace':          'https://youtu.be/7ov2wKqmeOk',
 }
 # Hub sections, in order: (id of the <h4 class="proj-sub"> on projects.html, menu label)
 GROUPS = [('apps-security', 'Security'), ('apps-finops', 'FinOps'), ('apps-training', 'Training'), ('apps-devops', 'DevOps'), ('apps-productivity', 'Productivity')]
