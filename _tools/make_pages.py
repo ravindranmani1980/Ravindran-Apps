@@ -234,15 +234,15 @@ def hub(groups, apps):
     </div>
   </section>''')
     n = len(listed)
-    desc = ('Cloud security, FinOps and security-awareness apps by Ravindran Mani: '
-            'Maniq Posture, Maniq Shield, Maniq Watch, Maniq Compare, Maniq Spend and more. Free to try in the browser.')
-    return head('Cloud Security & FinOps Apps | Ravindran Mani', desc, BASE + '/') + header('/') + f'''
+    desc = ('Free browser apps for IT and cloud teams by Ravindran Mani: cloud security, FinOps, DevOps and CI/CD, '
+            'security awareness training, AI governance and team productivity. No sign-up.')
+    return head('Maniq Apps: Free Tools for IT and Cloud Teams | Ravindran Mani', desc, BASE + '/') + header('/') + f'''
 <main id="main">
   <section class="alt hub-hero">
     <div class="wrap">
       <div class="kicker">{n} apps &middot; free &middot; no sign-up</div>
-      <h1>Cloud security and FinOps apps</h1>
-      <p>Tools for checking cloud security, controlling cloud spend and training people to spot attacks. Each one runs in your browser, right here on this site.</p>
+      <h1>Practical apps for IT and cloud teams</h1>
+      <p>Free tools for cloud security, cost control, DevOps, security training and team productivity. Each one runs in your browser, right here on this site.</p>
       <nav class="hub-nav" aria-label="App categories">{''.join(chips)}</nav>
     </div>
   </section>
