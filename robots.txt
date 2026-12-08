@@ -1,4 +1,5 @@
 User-agent: *
+Disallow: /api/
 Allow: /
-Sitemap: https://apps.ravindran.in/sitemap.xml
 
+Sitemap: https://apps.ravindran.in/sitemap.xml

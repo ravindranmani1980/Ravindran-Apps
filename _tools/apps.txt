@@ -11,11 +11,5 @@ maniq-spend           Azure-CloudCostIQ
 maniq-sweep           CloudBounty
 Maniq-Shield          AzureShield
 Maniq-Watch           AWS-Sentinel
-Maniq-Govern          maniq-govern
-Maniq-Chronos         Maniq-Chronos
 maniq-academy         CyberShield-EEE
 maniq-arcade          CyberGuard-Academy
-Maniq-Pipeline        Maniq-Pipeline
-Maniq-PipeCraft       Maniq-PipeCraft
-Maniq-Trace           Maniq-Trace
-Maniq-Vigil           Maniq-Vigil
