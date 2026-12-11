@@ -13,3 +13,10 @@ Maniq-Shield          AzureShield
 Maniq-Watch           AWS-Sentinel
 maniq-academy         CyberShield-EEE
 maniq-arcade          CyberGuard-Academy
+Maniq-Govern          maniq-govern
+Maniq-Vigil           Maniq-Vigil
+Maniq-PipeCraft       Maniq-PipeCraft
+Maniq-Pipeline        Maniq-Pipeline
+Maniq-Trace           Maniq-Trace
+Maniq-AutoOps         Maniq-AutoOps
+Maniq-Chronos         Maniq-Chronos
