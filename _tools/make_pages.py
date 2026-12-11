@@ -41,6 +41,7 @@ TAGLINE = {
     'Maniq-Pipeline':       'Hands-on CI/CD academy and deployment sandbox',
     'Maniq-PipeCraft':      'Visual Jenkins pipeline builder and DevOps studio',
     'Maniq-Trace':          'Azure DevOps delivery simulator for project managers',
+    'Maniq-AutoOps':        'Ticket-to-provisioning workflow explorer for infrastructure requests',
 }
 # What the frame intro says. Default: runs in the browser with sample data.
 INTRO = {
@@ -66,6 +67,7 @@ VIDEO = {
     'Maniq-Pipeline':       'https://youtu.be/ostKiSD8fBE',
     'Maniq-PipeCraft':      'https://youtu.be/gneyJH8XXcM',
     'Maniq-Trace':          'https://youtu.be/7ov2wKqmeOk',
+    'Maniq-AutoOps':        'https://youtu.be/r5IQJ6SAcgU',
 }
 # Hub sections, in order: (id of the <h4 class="proj-sub"> on projects.html, menu label)
 GROUPS = [('apps-security', 'Security'), ('apps-finops', 'FinOps'), ('apps-training', 'Training'), ('apps-devops', 'DevOps'), ('apps-productivity', 'Productivity')]
